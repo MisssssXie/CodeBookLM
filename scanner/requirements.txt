@@ -1,0 +1,11 @@
+fastapi
+uvicorn
+gitpython
+langchain
+langchain-openai
+langchain-google-genai
+python-dotenv
+requests
+pydantic
+supabase
+chromadb

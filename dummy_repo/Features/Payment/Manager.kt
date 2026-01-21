@@ -1,0 +1,1 @@
+class PaymentManager { fun pay() {} }

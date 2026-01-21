@@ -1,0 +1,1 @@
+class LoginManager { func login() {} }
